@@ -1,15 +1,13 @@
-# 场上手记 · Court Notes
+# 场上手记
 
-个人篮球训练计划、比赛复盘与成长记录。打开 GitHub Pages 发布网址即可使用。
+一个简单的个人篮球手记，只保留两个模块：
 
-## 使用方式
+- **训练计划**：日期、标题、自由编写训练内容。
+- **复盘记录**：日期、标题、自由书写比赛或训练记录与反思。
 
-- 训练项目逐项勾选，支持比赛与训练复盘、成长统计、记录搜索、JSON 导入导出。
-- 默认保存在浏览器本地。点击「GitHub 同步」，支持连接独立的私有日志仓库 chanshiguan-dai/court-notes-data。
-- 在 GitHub 设置中创建细粒度 Personal Access Token，仓库范围仅选 court-notes-data，Contents 权限 Read and write；将其输入网站中的同步界面。令牌仅保留在当前页面内存中，刷新后需重新连接，不会写入仓库。
-- 连接后在私有仓库的 journal.json 同步日志。未连接时新增或修改的记录保留在本机，连接后可同步。
-- 不要向公开仓库上传个人日志或任何令牌。
+默认记录保存在当前浏览器。右上角「同步」可连接独立的私有 GitHub 日志仓库 `court-notes-data`；只需为该仓库创建细粒度令牌（Contents: Read and write）。令牌仅存在当前页面会话内，不会写入仓库或本地存储。未连接时的新增、修改和删除会先存于本机。同步菜单也提供 JSON 导出、导入。
 
-## 开发构建
-`npm install` 后运行 `npm run build` 重新生成 index.html。
-GitHub Pages 可直接从 main 分支根目录部署 index.html，无需服务器。
+旧版数据字段仍会保留，不因界面简化而自动删除。
+
+## 开发
+`npm install` 后运行 `npm run build` 生成静态 `index.html`。GitHub Pages 从 main 分支根目录发布。
